@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/od/ClaudeDev/PromGraphana/src/PromGraphana.Console/PromGraphana.Console.csproj": {}
+  },
+  "projects": {
+    "/Users/od/ClaudeDev/PromGraphana/src/PromGraphana.Console/PromGraphana.Console.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/od/ClaudeDev/PromGraphana/src/PromGraphana.Console/PromGraphana.Console.csproj",
+        "projectName": "PromGraphana.Console",
+        "projectPath": "/Users/od/ClaudeDev/PromGraphana/src/PromGraphana.Console/PromGraphana.Console.csproj",
+        "packagesPath": "/Users/od/.nuget/packages/",
+        "outputPath": "/Users/od/ClaudeDev/PromGraphana/src/PromGraphana.Console/obj/",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "configFilePaths": [
+          "/Users/od/.config/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {
+          "dependencies": {
+            "prometheus-net": {
+              "target": "Package",
+              "version": "[8.2.1, )"
+            }
+          }
+        }
+      },
+      "runtimes": {
+        "win": {
+          "#import": []
+        },
+        "win-x64": {
+          "#import": []
+        },
+        "win-x86": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+# prometheus.yml
+#
+# Prometheus configuration for scraping the PromGraphana .NET console app.
+#
+# Key concepts:
+#   global.scrape_interval  — how often Prometheus pulls metrics from targets
+#   scrape_configs          — list of jobs (groups of targets to scrape)
+#   static_configs.targets  — list of host:port endpoints to scrape
+#
+# Prometheus stores scraped data as time series:
+#   {metric_name, label_set} -> [(timestamp, value), ...]
+#
+# On Mac/Windows: host.docker.internal resolves to the Docker host (your machine).
+# On Linux: use the actual IP of your host (e.g., 172.17.0.1) instead.
+
+global:
+  scrape_interval: 15s       # Scrape every 15 seconds
+  evaluation_interval: 15s   # Evaluate alerting rules every 15 seconds
+
+scrape_configs:
+  - job_name: "promgraphana-dotnet"
+    static_configs:
+      - targets:
+          - "host.docker.internal:9091"  # .NET console app metrics endpoint
+    metrics_path: /metrics
+    scrape_interval: 5s  # Override to 5s for this demo (faster feedback in Grafana)

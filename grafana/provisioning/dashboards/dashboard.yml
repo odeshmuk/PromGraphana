@@ -1,0 +1,14 @@
+# Grafana dashboard provisioning
+# Tells Grafana where to load dashboard JSON files from.
+
+apiVersion: 1
+
+providers:
+  - name: "PromGraphana"
+    orgId: 1
+    folder: "Market Data"
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards
